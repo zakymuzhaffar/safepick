@@ -1,10 +1,5 @@
-# SAFEPICK (alamat lama)
+# SAFEPICK → PPEWISE
 
-SAFEPICK sudah pindah. Halaman di repositori ini hanya mengalihkan pengunjung ke alamat baru:
+Aplikasi ini sudah berganti nama menjadi **PPEWISE** dan pindah ke https://ppewise.github.io/
 
-- Website: https://safepick.github.io/
-- Aplikasi: https://safepick.github.io/app/
-
-Kode sumbernya ada di https://github.com/safepick/safepick.github.io
-
-Kontak: zakymuzhaffar@mail.ugm.ac.id
+Halaman di repositori ini hanya mengalihkan pengunjung ke alamat baru.
